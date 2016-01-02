@@ -4,7 +4,7 @@
 
 ## known issues
 
-* Disable self calibration by commenting these line in **usbconfig.h** when using bare bone Attiny because on osx self calibration will timeout usb communication
+* Disable self calibration by commenting these line in **usbconfig.h** when using bare bone Attiny because on **OSX** self calibration will timeout usb communication
 
         //#define USB_CFG_HAVE_MEASURE_FRAME_LENGTH   1
         //#include "osccal.h"
